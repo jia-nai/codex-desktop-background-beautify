@@ -1,0 +1,23 @@
+{
+  "backgroundImage": "assets/background.png",
+  "backgroundAssetName": "custom-codex-background.png",
+  "backgroundPosition": "center",
+  "backgroundSize": "cover",
+  "backgroundSaturation": 0.82,
+  "backgroundContrast": 0.96,
+  "backgroundBrightness": 0.9,
+  "overlay": {
+    "leftOpacity": 0.74,
+    "centerOpacity": 0.54,
+    "rightOpacity": 0.64,
+    "topOpacity": 0.46,
+    "bottomOpacity": 0.54
+  },
+  "surfaces": {
+    "sidebarOpacity": 0.66,
+    "inputOpacity": 0.82,
+    "titlebarOpacity": 0.18,
+    "dropdownOpacity": 0.9,
+    "borderOpacity": 0.12
+  }
+}

@@ -1,0 +1,10 @@
+build/
+*.log
+*.asar
+*.asar.*
+assets/background.png
+assets/background.jpg
+assets/background.jpeg
+assets/background.webp
+assets/background.avif
+Codex.original-desktop-shortcut.lnk
